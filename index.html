@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonathan Kashou | Business Student Portfolio</title>
+    <meta name="description" content="Portfolio of Jonathan Kashou, a dedicated Business Student at Ohio University.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">JK.</a>
+            <nav class="nav">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link btn-primary">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container hero-content">
+                <p class="hero-subtitle">Business Student & Professional</p>
+                <h1 class="hero-title">Jonathan Kashou</h1>
+                <p class="hero-description">Hard-working, dedicated, and driven to make an impact. Building the future of business through experience and education.</p>
+                <div class="hero-buttons">
+                    <a href="#experience" class="btn btn-primary">View Experience</a>
+                    <a href="#contact" class="btn btn-outline">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero-bg-accent"></div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <p>I am currently a student at Ohio University, based in Brunswick, Ohio. I pride myself on a strong work ethic and a commitment to excellence in everything I do.</p>
+                    <p>With diverse experience in customer-facing roles—from food service to retail—I have developed resilience, effective communication skills, and the ability to multitask in fast-paced environments. I am eager to apply my business education and real-world experience to new professional challenges.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Experience</h2>
+                <div class="timeline">
+                    <!-- Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">Apr 2025 - Present</div>
+                        <div class="timeline-content">
+                            <h3>Food Delivery Driver</h3>
+                            <h4>DoorDash</h4>
+                            <p>Reliable and efficient delivery service provider. Managing time effectively to ensure prompt deliveries and high customer satisfaction rating.</p>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">Jun 2022 - Present</div>
+                        <div class="timeline-content">
+                            <h3>Stock Clerk</h3>
+                            <h4>Discount Drug Mart, Ohio</h4>
+                            <p>Maintaining inventory accuracy and store organization. Providing helpful assistance to customers and supporting daily store operations for over 3 years.</p>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-date">Nov 2020 - Present</div>
+                        <div class="timeline-content">
+                            <h3>Back of House Member</h3>
+                            <h4>Chick-fil-A Restaurants, Ohio</h4>
+                            <p>Demonstrating long-term commitment and teamwork in a high-volume environment. Focused on quality, speed, and operational excellence for over 5 years.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">Education</h2>
+                <div class="education-card">
+                    <div class="edu-icon">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+                    <div class="edu-details">
+                        <h3>Ohio University</h3>
+                        <p class="edu-degree">Student</p>
+                        <p class="edu-year">2023 - 2027</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section bg-dark">
+            <div class="container contact-container">
+                <h2 class="section-title text-light">Let's Connect</h2>
+                <p class="contact-text">I am always open to discussing new opportunities and connections.</p>
+                
+                <div class="contact-links">
+                    <a href="mailto:j.kashou04@gmail.com" class="contact-item">
+                        <i data-lucide="mail"></i>
+                        <span>j.kashou04@gmail.com</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/jkashou0305a" target="_blank" class="contact-item">
+                        <i data-lucide="linkedin"></i>
+                        <span>Connect on LinkedIn</span>
+                    </a>
+                    <div class="contact-item">
+                        <i data-lucide="map-pin"></i>
+                        <span>Brunswick, Ohio</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Jonathan Kashou. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
